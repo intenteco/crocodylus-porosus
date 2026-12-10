@@ -1,0 +1,22 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/crocodylus-porosus> a eco:HerpetofaunaSpecimen ;
+    dct:title "Estuarine crocodile" ;
+    dwc:scientificName "Crocodylus porosus" ;
+    dwc:vernacularName "Estuarine crocodile" ;
+    dwc:order "Crocodylia" ;
+    dwc:family "Crocodylidae" ;
+    eco:bodyPlan "croc" ;
+    eco:bodyLengthM "4.3"^^xsd:decimal ;
+    eco:adultMassKg "450.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:buoyancySpecificGravity "0.98"^^xsd:decimal ;
+    eco:safeDistanceM "40.0"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/crocodylus-porosus#socket_ground_contact> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/crocodylus-porosus#socket_gaze> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/crocodylus-porosus#socket_jaw_or_gill> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/crocodylus-porosus#socket_inspect> .
